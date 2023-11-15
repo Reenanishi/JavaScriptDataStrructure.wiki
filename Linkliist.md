@@ -1,4 +1,4 @@
-# Create. LL
+# Create LL
 ```
 class Node {
   constructor(data) {
