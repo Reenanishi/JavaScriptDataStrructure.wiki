@@ -1,10 +1,10 @@
 # Graph Structure Creation
 
-
+```
 class Graph {
   constructor() {
     this.nodes = {};
-  }
+  }++
 
   addNode(value) {
     this.nodes[value] = [];
@@ -83,3 +83,5 @@ graph.dfsWithStack(1);
 
 console.log("BFS with Queue:");
 graph.bfsWithQueue(1);
+
+```
