@@ -33,7 +33,7 @@ class Graph {
 
 # DFS With Stack
 ```
-  dfsWithStack(startNode) {
+ dfsWithStack(startNode) {
     const stack = [];
     const visited = {};
 
@@ -41,15 +41,21 @@ class Graph {
 
     while (stack.length > 0) {
       const currentNode = stack.pop();
+     console.log(startNode);
+     visited[startNode] = true;
 
-      if (!visited[currentNode]) {
-        console.log(currentNode);
-        visited[currentNode] = true;
-
-        stack.push(...this.nodes[currentNode].filter(neighbor => !visited[neighbor]));
+     
+    for (const neighbor of this.nodes[startNode]) {
+      if (!visited[neighbor]) {
+       stack.push(neighbor)
       }
     }
-  }
+
+   }
+
+}
+
+
 ```
 
 # BFS
