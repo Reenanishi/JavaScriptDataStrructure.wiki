@@ -139,3 +139,44 @@ const sortedArray = mergeSort(unsortedArray.slice());
 console.log("Unsorted Array:", unsortedArray);
 console.log("Sorted Array:", sortedArray);
 ```
+
+# Quick Sort
+```
+function quickSort(arr, start = 0, end = arr.length - 1) {
+  if (start < end) {
+    const pivotIndex = partition(arr, start, end);
+    quickSort(arr, start, pivotIndex - 1);
+    quickSort(arr, pivotIndex + 1, end);
+  }
+  return arr;
+}
+
+function partition(arr, start, end) {
+  const pivot = arr[end];
+  let i = start - 1;
+
+  for (let j = start; j < end; j++) {
+    if (arr[j] <= pivot) {
+      i++;
+      // Swap arr[i] and arr[j]
+      const temp = arr[i];
+      arr[i] = arr[j];
+      arr[j] = temp;
+    }
+  }
+
+  // Swap arr[i+1] and arr[end] (put the pivot in its correct position)
+  const temp = arr[i + 1];
+  arr[i + 1] = arr[end];
+  arr[end] = temp;
+
+  return i + 1;
+}
+
+// Example usage:
+const unsortedArray = [64, 25, 12, 22, 11];
+quickSort(unsortedArray);
+
+console.log("Unsorted Array:", unsortedArray);
+
+```
