@@ -14,7 +14,11 @@ class Graph {
     this.nodes[node1].push(node2);
     this.nodes[node2].push(node1);
   }
+}
+```
 
+# DFS Recursive
+```
   dfsRecursive(startNode, visited = {}) {
     console.log(startNode);
     visited[startNode] = true;
@@ -25,7 +29,10 @@ class Graph {
       }
     }
   }
+```
 
+# DFS With Stack
+```
   dfsWithStack(startNode) {
     const stack = [];
     const visited = {};
@@ -43,7 +50,10 @@ class Graph {
       }
     }
   }
+```
 
+# BFS
+```
   bfsWithQueue(startNode) {
     const queue = [];
     const visited = {};
@@ -61,10 +71,10 @@ class Graph {
       }
     }
   }
-}
+```
 
-// Example usage:
-
+# Example usages
+```
 const graph = new Graph();
 
 graph.addNode(1);
