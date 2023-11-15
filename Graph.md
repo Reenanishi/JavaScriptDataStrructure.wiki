@@ -54,8 +54,6 @@ class Graph {
    }
 
 }
-
-
 ```
 
 # BFS
@@ -68,13 +66,15 @@ class Graph {
 
     while (queue.length > 0) {
       const currentNode = queue.shift();
+      console.log(startNode);
+      visited[startNode] = true;
 
-      if (!visited[currentNode]) {
-        console.log(currentNode);
-        visited[currentNode] = true;
-
-        queue.push(...this.nodes[currentNode].filter(neighbor => !visited[neighbor]));
+     
+     for (const neighbor of this.nodes[startNode]) {
+       if (!visited[neighbor]) {
+         stack.push(neighbor)
       }
+     }
     }
   }
 ```
