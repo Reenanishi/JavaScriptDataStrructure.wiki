@@ -1,3 +1,5 @@
+# Create. LL
+```
 class Node {
   constructor(data) {
     this.data = data;
@@ -33,8 +35,11 @@ class LinkedList {
     newNode.next = this.head;
     this.head = newNode;
   }
+}
+```
 
-  // Method to remove a node with a specific data value from the linked list
+# Method to remove a node with a specific data value from the linked list
+```
   remove(data) {
     if (!this.head) {
       return;
@@ -56,7 +61,9 @@ class LinkedList {
   }
 
 ```
+
 # Method to traverse and print the linked list
+```
   traverse() {
     let current = this.head;
 
