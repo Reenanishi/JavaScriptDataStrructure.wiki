@@ -1,52 +1,53 @@
 # Queue
 
 ```
-class Stack {
+class Queue {
   constructor() {
     this.items = [];
   }
 
-  // Create (Push) operation
-  push(element) {
+  // Create (Enqueue) operation
+  enqueue(element) {
     this.items.push(element);
   }
 
   // Read (Peek) operation
   peek() {
-    return this.items[this.items.length - 1];
+    return this.items[0];
   }
 
-  // Update operation (not standard)
+  // Update operation (not standard for queues)
   update(oldElement, newElement) {
-    const index = this.items.lastIndexOf(oldElement);
+    const index = this.items.indexOf(oldElement);
     if (index !== -1) {
       this.items.splice(index, 1, newElement);
     }
   }
 
-  // Delete (Pop) operation
-  pop() {
-    return this.items.pop();
+  // Delete (Dequeue) operation
+  dequeue() {
+    return this.items.shift();
   }
 }
 
 // Example usage:
-const myStack = new Stack();
+const myQueue = new Queue();
 
 // Create
-myStack.push(10);
-myStack.push(20);
-myStack.push(30);
+myQueue.enqueue(10);
+myQueue.enqueue(20);
+myQueue.enqueue(30);
 
 // Read
-console.log("Top element:", myStack.peek());
+console.log("Front element:", myQueue.peek());
 
 // Update (not standard)
-myStack.update(20, 25);
+myQueue.update(20, 25);
 
 // Delete
-const poppedElement = myStack.pop();
+const dequeuedElement = myQueue.dequeue();
 
-console.log("Popped element:", poppedElement);
-console.log("Stack after operations:", myStack.items);
+console.log("Dequeued element:", dequeuedElement);
+console.log("Queue after operations:", myQueue.items);
+
 ```
