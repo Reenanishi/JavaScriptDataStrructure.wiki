@@ -42,22 +42,21 @@ class Graph {
 
     while (stack.length > 0) {
       const currentNode = stack.pop();
-     console.log(currentNode);
-     visited[currentNode] = true;
+      console.log(currentNode);
+      visited[currentNode] = true;
 
-     
-    for (const neighbor of this.nodes[currentNode]) {
-      if (!visited[neighbor]) {
-       stack.push(neighbor)
+      for (const neighbor of this.nodes[currentNode]) {
+        if (!visited[neighbor]) {
+          stack.push(neighbor);
+        }
       }
     }
-    }
-   }
+  }
 ```
 
 # BFS
 ```
-     bfsWithQueue(startNode) {
+  bfsWithQueue(startNode) {
     const queue = [];
     const visited = {};
 
@@ -68,12 +67,11 @@ class Graph {
       console.log(currentNode);
       visited[currentNode] = true;
 
-     
-     for (const neighbor of this.nodes[currentNode]) {
-       if (!visited[neighbor]) {
-         queue.push(neighbor)
+      for (const neighbor of this.nodes[currentNode]) {
+        if (!visited[neighbor]) {
+          queue.push(neighbor);
+        }
       }
-     }
     }
   }
 ```
