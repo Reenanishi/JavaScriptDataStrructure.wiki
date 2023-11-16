@@ -1,5 +1,5 @@
 # Graph
-## Graph Structure Creation
+### Graph Structure Creation
 
 ```
 class Graph {
@@ -18,7 +18,7 @@ class Graph {
 }
 ```
 
-## DFS Recursive
+### DFS Recursive
 ```
  dfsRecursive(startNode, visited = {}) {
     console.log(startNode);
@@ -33,7 +33,7 @@ class Graph {
   
 ```
 
-## DFS With Stack
+### DFS With Stack
 ```
   dfsWithStack(startNode) {
     const stack = [];
@@ -55,7 +55,7 @@ class Graph {
   }
 ```
 
-## BFS
+### BFS
 ```
   bfsWithQueue(startNode) {
     const queue = [];
@@ -77,7 +77,7 @@ class Graph {
   }
 ```
 
-## Example usages
+### Example usages
 ```
 const graph = new Graph();
 
