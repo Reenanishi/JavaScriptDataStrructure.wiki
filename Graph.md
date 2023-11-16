@@ -19,7 +19,7 @@ class Graph {
 
 # DFS Recursive
 ```
-  dfsRecursive(startNode, visited = {}) {
+ dfsRecursive(startNode, visited = {}) {
     console.log(startNode);
     visited[startNode] = true;
 
@@ -29,11 +29,12 @@ class Graph {
       }
     }
   }
+  
 ```
 
 # DFS With Stack
 ```
- dfsWithStack(startNode) {
+  dfsWithStack(startNode) {
     const stack = [];
     const visited = {};
 
@@ -41,24 +42,22 @@ class Graph {
 
     while (stack.length > 0) {
       const currentNode = stack.pop();
-     console.log(startNode);
-     visited[startNode] = true;
+     console.log(currentNode);
+     visited[currentNode] = true;
 
      
-    for (const neighbor of this.nodes[startNode]) {
+    for (const neighbor of this.nodes[currentNode]) {
       if (!visited[neighbor]) {
        stack.push(neighbor)
       }
     }
-
+    }
    }
-
-}
 ```
 
 # BFS
 ```
-  bfsWithQueue(startNode) {
+     bfsWithQueue(startNode) {
     const queue = [];
     const visited = {};
 
@@ -66,13 +65,13 @@ class Graph {
 
     while (queue.length > 0) {
       const currentNode = queue.shift();
-      console.log(startNode);
-      visited[startNode] = true;
+      console.log(currentNode);
+      visited[currentNode] = true;
 
      
-     for (const neighbor of this.nodes[startNode]) {
+     for (const neighbor of this.nodes[currentNode]) {
        if (!visited[neighbor]) {
-         stack.push(neighbor)
+         queue.push(neighbor)
       }
      }
     }
